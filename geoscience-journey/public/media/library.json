@@ -1,0 +1,16 @@
+[
+ {
+  "id": "tsunami-comic",
+  "subject": "geography",
+  "form": "",
+  "chapter": "",
+  "topic": "Tsunami",
+  "type": "comic",
+  "comic": "tsunami",
+  "title": {
+   "ms": "Komik: Rahsia di Sebalik Tsunami",
+   "en": "Comic: The Secret Behind a Tsunami"
+  },
+  "status": "draft"
+ }
+]

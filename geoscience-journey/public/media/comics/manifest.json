@@ -1,0 +1,32 @@
+[
+ {
+  "id": "tsunami",
+  "title": {
+   "ms": "Rahsia di Sebalik Tsunami",
+   "en": "The Secret Behind a Tsunami"
+  },
+  "panels": [
+   {
+    "src": "/media/comics/tsunami/1.svg",
+    "cap": {
+     "ms": "Laut kelihatan tenang, tetapi di dasar laut sesuatu sedang berlaku.",
+     "en": "The sea looks calm, but something is happening on the seabed."
+    }
+   },
+   {
+    "src": "/media/comics/tsunami/2.svg",
+    "cap": {
+     "ms": "Dua plet tektonik tergelincir tiba-tiba dan mengangkat dasar laut.",
+     "en": "Two tectonic plates suddenly slip and lift the seabed."
+    }
+   },
+   {
+    "src": "/media/comics/tsunami/3.svg",
+    "cap": {
+     "ms": "Gelombang menghampiri pantai, menjadi lebih tinggi di air cetek. Pindah ke tempat tinggi!",
+     "en": "Waves reach the coast and grow taller in shallow water. Move to high ground!"
+    }
+   }
+  ]
+ }
+]

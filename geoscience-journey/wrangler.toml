@@ -1,0 +1,12 @@
+name = "geoscience-journey"
+pages_build_output_dir = "dist"
+compatibility_date = "2024-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "geoscience-db"
+database_id = "b33db309-9cda-4dce-aad1-8e9fea24b21d"
+
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "geoscience-media"

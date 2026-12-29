@@ -1,0 +1,1 @@
+{"name":"geoscience-journey","private":true,"type":"module","scripts":{"dev":"vite","build":"vite build","db:local":"wrangler d1 execute geoscience-db --local --file=migrations/0001_init.sql","dev:full":"vite build && wrangler pages dev dist"},"dependencies":{"three":"^0.160.0"},"devDependencies":{"vite":"^5.4.0","wrangler":"^3.90.0"}}
